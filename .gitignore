@@ -1,0 +1,37 @@
+# IDE
+.idea/
+*.iml
+*.swp
+
+# Java/Maven
+target/
+*.class
+*.log
+
+# Runtime upload directories (gold images, reference images)
+# Generated at runtime — never commit
+backend/uploads/
+backend/storage/
+
+# OS
+.DS_Store
+Git-Workflow-Guidelines.md
+
+# Secrets
+secrets.properties
+
+# Editors
+.vscode/
+~$*
+backend/.env
+backend/env
+.env
+project_tree.txt
+LOCAL_SCRATCHPAD.md
+MAINTENANCE_GUIDE.md
+SwipeLab Maintenance Guide.pdf
+
+# Playwright generated files
+test-results/
+playwright-report/
+playwright/.cache/
